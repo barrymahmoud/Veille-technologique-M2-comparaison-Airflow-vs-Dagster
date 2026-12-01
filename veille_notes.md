@@ -40,9 +40,10 @@ Lecture faite par recherche web (extraits de pages, parfois d'une version préc�
 ## 3. Précautions de rédaction
 
 - Le nombre d'étoiles, de forks ou de commits ne mesure pas la qualité d'un outil : ne pas le présenter comme un avantage.
-- Les phrases de positionnement viennent des éditeurs : les écrire comme « selon la documentation de Dagster », jamais comme un fait vérifié.
-- Les exemples du README d'Airflow sur le versionnement sont en 2.x : ne pas en déduire le calendrier des versions 3.x.
+- Les phrases de positionnement viennent des éditeurs 
+
+- Les exemples du README d'Airflow sur le versionnement sont en 2.x.
 - Chaque ligne du rapport qui s'appuie sur cette veille doit citer l'adresse et la date de consultation.
 - Dans notre montage, Airflow utilise le CeleryExecutor du fichier Compose officiel alors que la documentation indique le LocalExecutor comme exécuteur par défaut : la comparaison de mémoire (7 conteneurs contre 1) compare deux configurations différentes, pas deux minimums.
 - Dagster a été testé avec `dagster dev -f`, que la documentation réserve au développement local.
-- Les pages lues pour les fuseaux (Airflow) et les secrets (Airflow) datent de versions plus anciennes que la 3.3.2 : à confirmer sur la bonne version.
+- Les pages lues pour les fuseaux (Airflow) et les secrets (Airflow) datent de versions plus anciennes que la 3.3.2 
